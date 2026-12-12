@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="$width" height="$height" viewBox="$viewport" role="img" aria-labelledby="title summary">
+  <title id="title">GitHub activity and language mix</title>
+  <desc id="summary">Rank $rank. $stars stars, $commits public commits, $prs pull requests, $issues issues. Contributed to $contributed other repositories in the past year. $languages</desc>
+  <style>
+    :root {
+      fill: #191e3d;
+      --label: #424c63; --accent: #067f80;
+      --lang-1: #d79500; --lang-2: #0a998e; --lang-3: #e15170; --lang-4: #9163d3;
+      --lang-5: #367cd8; --lang-6: #eb8035; --lang-7: #48a24e; --lang-8: #798195;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        fill: #f3f5ff;
+        --label: #c0c9db; --accent: #5bd6cd;
+        --lang-1: #ffda57; --lang-2: #41cec2; --lang-3: #fc8096; --lang-4: #baa3f7;
+        --lang-5: #73acfa; --lang-6: #ffae6e; --lang-7: #95dc91; --lang-8: #d4d8e6;
+      }
+    }
+    text { font: 400 22px system-ui, -apple-system, "Segoe UI", Arial, sans-serif; font-variant-numeric: tabular-nums }
+    .headline { font-size: 32px; font-weight: 700; text-anchor: middle }
+    .rank { font-size: 44px; font-weight: 700 }
+    .label { fill: var(--label) }
+    .value { text-anchor: end }
+    .value text { font-size: 20px }
+    @media (prefers-reduced-motion: no-preference) {
+      .levels path, .grooves, .glint { transform-box: fill-box; transform-origin: center }
+      .levels path { animation: pulse 1.6s ease-in-out infinite alternate }
+      .levels path:nth-child(2n) { animation-duration: 1.15s; animation-delay: -.8s }
+      .levels path:nth-child(3n) { animation-delay: -1.2s }
+      .grooves { animation: spin 6s linear infinite }
+      .glint { animation: sparkle 4s ease-in-out infinite }
+      .glint.late { animation-delay: -2s }
+      @keyframes pulse { from { transform: scaleY(.65) } to { transform: scaleY(1.1) } }
+      @keyframes spin { to { transform: rotate(360deg) } }
+      @keyframes sparkle { 0%, 65%, 100% { transform: scale(1) } 80% { transform: scale(.66) } 90% { transform: scale(1.08) } }
+    }
+  </style>
+  <g transform="translate($activity_origin)">
+    <text class="headline" transform="translate(236 40) skewX(-10)" y="12">Activity</text>
+    <defs>
+      <path id="shine" d="M0 -16 Q3 -3 16 0 Q3 3 0 16 Q-3 3 -16 0 Q-3 -3 0 -16Z"/>
+    </defs>
+    <g transform="translate(152 40) scale(.75)"><use class="glint" href="#shine" fill="var(--accent)"/></g>
+    <g transform="translate(320 40) scale(.75)"><use class="glint late" href="#shine" fill="#f6778a"/></g>
+    <g fill="none" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+      <g transform="translate(36 104) scale(.84)">
+        <path d="M0 -12L4 -4L13 -3L6 3L8 12L0 8L-8 12L-6 3L-13 -3L-4 -4Z"/>
+      </g>
+      <g transform="translate(36 144) scale(.84)">
+        <circle r="6"/><path d="M-12 0H-6 M6 0H12"/>
+      </g>
+      <g transform="translate(36 184) scale(.84)">
+        <circle cx="-8" cy="-9" r="3"/><circle cx="-8" cy="9" r="3"/><circle cx="8" cy="9" r="3"/>
+        <path d="M-8 -6V6 M8 6V-4Q8 -8 4 -8H-1 M3 -12L-1 -8L3 -4"/>
+      </g>
+      <g transform="translate(36 224) scale(.84)">
+        <circle r="11.5"/><path d="M0 -6V0 M0 6V6.2"/>
+      </g>
+      <g transform="translate(36 264) scale(.84)">
+        <path d="M-10 8V-7Q-10 -11 -6 -11H10V11H-6A4 4 0 0 1 -6 3H10 M-2 -11V-2L1 -4L4 -2V-11"/>
+      </g>
+    </g>
+    <g class="label" transform="translate(64 0)">
+      <text y="112">Stars</text>
+      <text y="152">Commits</text>
+      <text y="192">Pull requests</text>
+      <text y="232">Issues</text>
+      <text y="272">Contributed to</text>
+    </g>
+    <path d="M136 104H392 M176 144H392 M216 184H392 M144 224H392 M232 264H392"
+          fill="none" stroke="#8495aa" stroke-opacity=".4" stroke-width="2" stroke-linecap="round" stroke-dasharray=".1 7.9"/>
+    <g class="value" transform="translate(448 0)">
+      <text y="112">$stars</text>
+      <text y="152">$commits</text>
+      <text y="192">$prs</text>
+      <text y="232">$issues</text>
+      <text y="272">$contributed</text>
+    </g>
+  </g>
+  <defs>
+    <path id="star" d="M-9 -88 Q0 -102 9 -88 L32 -48 L79 -40 Q99 -37 86 -22 L53 13 L60 60 Q63 79 46 71 L0 50 L-46 71 Q-63 79 -60 60 L-53 13 L-86 -22 Q-99 -37 -79 -40 L-32 -48Z"/>
+    <path id="horn" d="M-48 -40 C-62 -54 -54 -77 -43 -85 Q-46 -65 -26 -56 Q-30 -38 -48 -40Z"/>
+  </defs>
+  <g transform="translate($star)">
+    <g transform="scale(.6895) translate(-8 2) rotate(10)" stroke-linejoin="round" fill="#141932">
+      <use href="#star" x="5" y="6" stroke="var(--accent)" stroke-width="16"/>
+      <use href="#star" stroke="#fffdf6" stroke-width="14"/>
+      <use href="#horn" stroke="#fffdf6" stroke-width="10"/>
+      <use href="#horn" transform="scale(-1 1)" stroke="#fffdf6" stroke-width="10"/>
+      <use href="#star" stroke="#141932" stroke-width="5" fill="#ffdb49"/>
+      <use href="#horn" stroke="#141932" stroke-width="3"/>
+      <use href="#horn" transform="scale(-1 1)" stroke="#141932" stroke-width="3"/>
+    </g>
+    <text class="rank" fill="#141932" text-anchor="middle" transform="translate(-3 16) skewX(-10)">$rank</text>
+  </g>
+  <g transform="translate($languages_origin)">
+    <text class="headline" transform="translate(236 40) skewX(-10)" y="12">Language mix</text>
+    <g class="levels" transform="translate(376 40)" stroke="var(--accent)" stroke-width="3" stroke-linecap="round">
+      <path d="M-12 -3V3"/><path d="M-6 -7V7"/><path d="M0 -10V10"/>
+      <path d="M6 -7V7"/><path d="M12 -3V3"/>
+    </g>
+    <g transform="translate(96 40) scale(.75)">
+      <circle r="16" fill="#ffdb49"/>
+      <circle r="4" fill="#141932"/>
+      <path class="grooves" d="M-12 0A12 12 0 0 1 0 -12 M-8 0A8 8 0 0 1 0 -8 M12 0A12 12 0 0 1 0 12 M8 0A8 8 0 0 1 0 8" stroke="#141932" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+    </g>
+    <defs>
+      <clipPath id="meter"><rect width="424" height="12" rx="6"/></clipPath>
+    </defs>
+    <g transform="translate(24 98)" clip-path="url(#meter)" shape-rendering="crispEdges">
+      $bars
+    </g>
+    $labels
+  </g>
+</svg>

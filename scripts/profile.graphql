@@ -1,0 +1,26 @@
+query($endCursor: String) {
+  prs: search(type: ISSUE, query: "author:eluvane is:pr is:public", first: 1) { issueCount }
+  issues: search(type: ISSUE, query: "author:eluvane is:issue is:public", first: 1) { issueCount }
+  user(login: "eluvane") {
+    followers { totalCount }
+    repositoriesContributedTo(first: 1, privacy: PUBLIC, includeUserRepositories: false,
+        contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY]) { totalCount }
+    contributionsCollection {
+      totalRepositoriesWithContributedPullRequestReviews
+      pullRequestReviewContributionsByRepository(maxRepositories: 100) {
+        repository { visibility }
+        contributions { totalCount }
+      }
+    }
+    repositories(first: 100, after: $endCursor, privacy: PUBLIC, ownerAffiliations: OWNER) {
+      pageInfo { hasNextPage endCursor }
+      nodes {
+        stargazerCount
+        isFork
+        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+          edges { size node { name } }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+name: Update profile stats
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+concurrency: profile-stats
+
+jobs:
+  update:
+    if: >-
+      github.repository == 'eluvane/eluvane' &&
+      github.ref == 'refs/heads/main' &&
+      !github.event.repository.private
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+
+      - name: Check the generator
+        run: |
+          python -m pip install --only-binary=:all: --no-deps defusedxml==0.7.1
+          python -m unittest
+
+      - name: Generate profile images
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/generate.py
+
+      - name: Publish changed images
+        run: |
+          git add -- assets/profile.svg assets/mobile.svg
+          if git diff --cached --quiet; then
+            echo "Profile stats are up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update profile stats'
+          git push origin HEAD:main
