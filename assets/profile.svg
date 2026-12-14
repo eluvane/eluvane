@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="816" height="228" viewBox="-16.32 -4.56 1120.64 313.12" role="img" aria-labelledby="title summary">
   <title id="title">GitHub activity and language mix</title>
-  <desc id="summary">Rank C+. 4 stars, 94 public commits, 139 pull requests, 0 issues. Contributed to 3 other repositories in the past year. C 55.24%, Python 21.92%, Rust 9.79%, JavaScript 5.36%, TypeScript 4.86%, HTML 1.23%, Shell 1.13%, Lean 0.47%</desc>
+  <desc id="summary">Rank C+. 4 stars, 95 public commits, 141 pull requests, 0 issues. Contributed to 3 other repositories in the past year. C 55.24%, Python 21.92%, Rust 9.79%, JavaScript 5.36%, TypeScript 4.86%, HTML 1.23%, Shell 1.13%, Lean 0.47%</desc>
   <style>
     :root {
       fill: #191e3d;
@@ -71,8 +71,8 @@
           fill="none" stroke="#8495aa" stroke-opacity=".4" stroke-width="2" stroke-linecap="round" stroke-dasharray=".1 7.9"/>
     <g class="value" transform="translate(448 0)">
       <text y="112">4</text>
-      <text y="152">94</text>
-      <text y="192">139</text>
+      <text y="152">95</text>
+      <text y="192">141</text>
       <text y="232">0</text>
       <text y="272">3</text>
     </g>
@@ -108,10 +108,10 @@
       <clipPath id="meter"><rect width="424" height="12" rx="6"/></clipPath>
     </defs>
     <g transform="translate(24 98)" clip-path="url(#meter)" shape-rendering="crispEdges">
-      <rect x="0.0000" width="234.2388" height="12" fill="var(--lang-1)"/>
-      <rect x="234.2388" width="92.9548" height="12" fill="var(--lang-2)"/>
-      <rect x="327.1936" width="41.4955" height="12" fill="var(--lang-3)"/>
-      <rect x="368.6891" width="22.7146" height="12" fill="var(--lang-4)"/>
+      <rect x="0.0000" width="234.2386" height="12" fill="var(--lang-1)"/>
+      <rect x="234.2386" width="92.9551" height="12" fill="var(--lang-2)"/>
+      <rect x="327.1937" width="41.4955" height="12" fill="var(--lang-3)"/>
+      <rect x="368.6892" width="22.7146" height="12" fill="var(--lang-4)"/>
       <rect x="391.4038" width="20.5895" height="12" fill="var(--lang-5)"/>
       <rect x="411.9932" width="5.2199" height="12" fill="var(--lang-6)"/>
       <rect x="417.2132" width="4.7845" height="12" fill="var(--lang-7)"/>
