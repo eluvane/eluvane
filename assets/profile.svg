@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="816" height="228" viewBox="-16.32 -4.56 1120.64 313.12" role="img" aria-labelledby="title summary">
   <title id="title">GitHub activity and language mix</title>
-  <desc id="summary">Rank B-. 1 stars, 109 public commits, 151 pull requests, 0 issues. Contributed to 5 other repositories in the past year. Rust 46.99%, TypeScript 23.24%, JavaScript 18.78%, HTML 5.77%, Lean 2.27%, Python 1.89%, C 0.64%, Go 0.42%</desc>
+  <desc id="summary">Rank B-. 2 stars, 111 public commits, 151 pull requests, 0 issues. Contributed to 5 other repositories in the past year. Rust 47.51%, TypeScript 22.35%, JavaScript 18.06%, HTML 5.55%, Python 3.12%, Lean 2.18%, C 0.83%, Go 0.40%</desc>
   <style>
     :root {
       fill: #191e3d;
@@ -70,8 +70,8 @@
     <path d="M136 104H392 M176 144H392 M216 184H392 M144 224H392 M232 264H392"
           fill="none" stroke="#8495aa" stroke-opacity=".4" stroke-width="2" stroke-linecap="round" stroke-dasharray=".1 7.9"/>
     <g class="value" transform="translate(448 0)">
-      <text y="112">1</text>
-      <text y="152">109</text>
+      <text y="112">2</text>
+      <text y="152">111</text>
       <text y="192">151</text>
       <text y="232">0</text>
       <text y="272">5</text>
@@ -108,22 +108,22 @@
       <clipPath id="meter"><rect width="424" height="12" rx="6"/></clipPath>
     </defs>
     <g transform="translate(24 98)" clip-path="url(#meter)" shape-rendering="crispEdges">
-      <rect x="0.0000" width="199.2447" height="12" fill="var(--lang-1)"/>
-      <rect x="199.2447" width="98.5422" height="12" fill="var(--lang-2)"/>
-      <rect x="297.7869" width="79.6221" height="12" fill="var(--lang-3)"/>
-      <rect x="377.4090" width="24.4667" height="12" fill="var(--lang-4)"/>
-      <rect x="401.8758" width="9.6145" height="12" fill="var(--lang-5)"/>
-      <rect x="411.4902" width="8.0171" height="12" fill="var(--lang-6)"/>
-      <rect x="419.5074" width="2.7147" height="12" fill="var(--lang-7)"/>
-      <rect x="422.2221" width="1.7779" height="12" fill="var(--lang-8)"/>
+      <rect x="0.0000" width="201.4485" height="12" fill="var(--lang-1)"/>
+      <rect x="201.4485" width="94.7589" height="12" fill="var(--lang-2)"/>
+      <rect x="296.2075" width="76.5652" height="12" fill="var(--lang-3)"/>
+      <rect x="372.7726" width="23.5274" height="12" fill="var(--lang-4)"/>
+      <rect x="396.3000" width="13.2247" height="12" fill="var(--lang-5)"/>
+      <rect x="409.5247" width="9.2453" height="12" fill="var(--lang-6)"/>
+      <rect x="418.7701" width="3.5203" height="12" fill="var(--lang-7)"/>
+      <rect x="422.2904" width="1.7096" height="12" fill="var(--lang-8)"/>
     </g>
-    <g transform="translate(0 152)"><circle cx="30" cy="-8" r="6" fill="var(--lang-1)"/><text class="label" x="48">Rust</text><g class="value"><text x="224">46.99%</text></g></g>
-    <g transform="translate(0 192)"><circle cx="30" cy="-8" r="6" fill="var(--lang-2)"/><text class="label" x="48" textLength="100" lengthAdjust="spacingAndGlyphs">TypeScript</text><g class="value"><text x="224">23.24%</text></g></g>
-    <g transform="translate(0 232)"><circle cx="30" cy="-8" r="6" fill="var(--lang-3)"/><text class="label" x="48" textLength="100" lengthAdjust="spacingAndGlyphs">JavaScript</text><g class="value"><text x="224">18.78%</text></g></g>
-    <g transform="translate(0 272)"><circle cx="30" cy="-8" r="6" fill="var(--lang-4)"/><text class="label" x="48">HTML</text><g class="value"><text x="224">5.77%</text></g></g>
-    <g transform="translate(224 152)"><circle cx="30" cy="-8" r="6" fill="var(--lang-5)"/><text class="label" x="48">Lean</text><g class="value"><text x="224">2.27%</text></g></g>
-    <g transform="translate(224 192)"><circle cx="30" cy="-8" r="6" fill="var(--lang-6)"/><text class="label" x="48">Python</text><g class="value"><text x="224">1.89%</text></g></g>
-    <g transform="translate(224 232)"><circle cx="30" cy="-8" r="6" fill="var(--lang-7)"/><text class="label" x="48">C</text><g class="value"><text x="224">0.64%</text></g></g>
-    <g transform="translate(224 272)"><circle cx="30" cy="-8" r="6" fill="var(--lang-8)"/><text class="label" x="48">Go</text><g class="value"><text x="224">0.42%</text></g></g>
+    <g transform="translate(0 152)"><circle cx="30" cy="-8" r="6" fill="var(--lang-1)"/><text class="label" x="48">Rust</text><g class="value"><text x="224">47.51%</text></g></g>
+    <g transform="translate(0 192)"><circle cx="30" cy="-8" r="6" fill="var(--lang-2)"/><text class="label" x="48" textLength="100" lengthAdjust="spacingAndGlyphs">TypeScript</text><g class="value"><text x="224">22.35%</text></g></g>
+    <g transform="translate(0 232)"><circle cx="30" cy="-8" r="6" fill="var(--lang-3)"/><text class="label" x="48" textLength="100" lengthAdjust="spacingAndGlyphs">JavaScript</text><g class="value"><text x="224">18.06%</text></g></g>
+    <g transform="translate(0 272)"><circle cx="30" cy="-8" r="6" fill="var(--lang-4)"/><text class="label" x="48">HTML</text><g class="value"><text x="224">5.55%</text></g></g>
+    <g transform="translate(224 152)"><circle cx="30" cy="-8" r="6" fill="var(--lang-5)"/><text class="label" x="48">Python</text><g class="value"><text x="224">3.12%</text></g></g>
+    <g transform="translate(224 192)"><circle cx="30" cy="-8" r="6" fill="var(--lang-6)"/><text class="label" x="48">Lean</text><g class="value"><text x="224">2.18%</text></g></g>
+    <g transform="translate(224 232)"><circle cx="30" cy="-8" r="6" fill="var(--lang-7)"/><text class="label" x="48">C</text><g class="value"><text x="224">0.83%</text></g></g>
+    <g transform="translate(224 272)"><circle cx="30" cy="-8" r="6" fill="var(--lang-8)"/><text class="label" x="48">Go</text><g class="value"><text x="224">0.40%</text></g></g>
   </g>
 </svg>
