@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="816" height="228" viewBox="-16.32 -4.56 1120.64 313.12" role="img" aria-labelledby="title summary">
   <title id="title">GitHub activity and language mix</title>
-  <desc id="summary">Rank B-. 2 stars, 111 public commits, 152 pull requests, 0 issues. Contributed to 5 other repositories in the past year. Rust 47.51%, TypeScript 22.35%, JavaScript 18.06%, HTML 5.55%, Python 3.12%, Lean 2.18%, C 0.83%, Go 0.40%</desc>
+  <desc id="summary">Rank B-. 2 stars, 112 public commits, 152 pull requests, 0 issues. Contributed to 5 other repositories in the past year. Rust 47.51%, TypeScript 22.35%, JavaScript 18.06%, HTML 5.55%, Python 3.12%, Lean 2.18%, C 0.83%, Go 0.40%</desc>
   <style>
     :root {
       fill: #191e3d;
@@ -71,7 +71,7 @@
           fill="none" stroke="#8495aa" stroke-opacity=".4" stroke-width="2" stroke-linecap="round" stroke-dasharray=".1 7.9"/>
     <g class="value" transform="translate(448 0)">
       <text y="112">2</text>
-      <text y="152">111</text>
+      <text y="152">112</text>
       <text y="192">152</text>
       <text y="232">0</text>
       <text y="272">5</text>
